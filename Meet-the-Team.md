@@ -1,8 +1,30 @@
-## Roles:
-**Front End**: Nathan, Ryan, Brianna, Natalie (lead)  
-**Back End**: Andrew, Zack (lead), Tyler, Leo, Jordan, Rachel
-**UX/UI Design**: Natalie, Kayla, Brianna (lead)
-**PM/BA**: MacArthur  
-**Product Owner**: Kevin Cheesman
-**Technical Resources**: Will Allen, Akhterul Mustafa
+# Roles
+
+### Functional Roles:
+* Kevin Cheesman - Product Owner 
+* MacArthur Peterson - Project Manager / Business Analyst
+* Technical Resources - Will Allen, Akhterul Mustafa
+
+### UX Designers:
+* Brianna Johnson - Lead
+* Natalie Throckmorton
+
+### Front End Developers:
+* Natalie Throckmorton - Lead
+* Brianna Johnson
+* Nathan Steele
+* Tyler Alexander
+* Ryan Tansey
+
+### Back End Developers:
+* Zachary Wiseman - Lead
+* Andrew Smith
+* Jordan Cahill
+* Leo Gordillo
+* Rachel Frock
+
+### Cloud:
+* Alexander Velasquez - Lead
+
+
 
