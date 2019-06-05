@@ -12,9 +12,8 @@
 ### Front End Developers:
 * Natalie Throckmorton - Lead
 * Brianna Johnson
-* Nathan Steele
+* Dymyll Jones
 * Tyler Alexander
-* Ryan Tansey
 
 ### Back End Developers:
 * Zachary Wiseman - Lead
