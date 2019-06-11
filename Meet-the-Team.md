@@ -14,6 +14,7 @@
 * Brianna Johnson
 * Dymyll Jones
 * Tyler Alexander
+* Clark Baumgartner
 
 ### Back End Developers:
 * Zachary Wiseman - Lead
@@ -21,9 +22,11 @@
 * Jordan Cahill
 * Leo Gordillo
 * Rachel Frock
+* Liberty Failor
 
 ### Cloud:
-* Alexander Velasquez - Lead
+* Rachel Frock - Lead
+* Alexander Velasquez
 
 
 
