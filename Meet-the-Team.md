@@ -3,7 +3,7 @@
 ### Functional Roles:
 * Kevin Cheesman - Product Owner 
 * MacArthur Peterson - Project Manager / Business Analyst
-* Technical Resources - Will Allen, Akhterul Mustafa
+* Will Allen, Akhterul Mustafa - Technical Resources
 
 ### UX Designers:
 * Brianna Johnson - Lead
@@ -18,7 +18,6 @@
 
 ### Back End Developers:
 * Zachary Wiseman - Lead
-* Andrew Smith
 * Jordan Cahill
 * Leo Gordillo
 * Rachel Frock
