@@ -6,6 +6,7 @@ Here you will find the architecture, libraries, methodologies, and best practice
 * [Node](https://nodejs.org/en/)
 * [Angular CLI](https://cli.angular.io/)
 * [Git](https://git-scm.com/)
+* [TSLint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)
 ### Dependencies
 * [Bootstrap](https://getbootstrap.com/) (Grid and misc mixins/functions only)
 * [Angular Material](https://material.angular.io/)
