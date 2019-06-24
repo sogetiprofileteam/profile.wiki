@@ -31,7 +31,11 @@ Here you will find the architecture, libraries, methodologies, and best practice
 * [State Management](https://dev.to/avatsaev/simple-state-management-in-angular-with-only-services-and-rxjs-41p8)
 * [Lazy Loading](https://angular.io/guide/lazy-loading-ngmodules)
 
+
+
 # Back End Information
+
+Here you will find the architecture, libraries, methodologies, and best practices the back end will be using. 
 
 ## Get Started
 1. Install the tools shown below
