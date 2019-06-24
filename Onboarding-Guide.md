@@ -44,7 +44,7 @@ Here you will find the architecture, libraries, methodologies, and best practice
 * [Git](https://git-scm.com/downloads)
 
 # Database
-* ElasticSearch
+* [Elasticsearch](https://www.elastic.co/)
 
 ## CI/CD
 * Azure Pipelines
