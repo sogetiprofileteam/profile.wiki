@@ -33,6 +33,9 @@ Here you will find the architecture, libraries, methodologies, and best practice
 
 # Back End Information
 
+## Get Started
+1. Install the tools shown below
+
 ## Tools to Install
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [.NET Core 2.2](https://dotnet.microsoft.com/download)
