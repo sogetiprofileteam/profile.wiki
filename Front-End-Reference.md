@@ -1,5 +1,5 @@
 
-Here you will find the architecture, libraries, methodologies, and best practices the front end will be using. We will be using the [Angular](https://angular.io/) framework.
+Here you will find the architecture, libraries, methodologies, and best practices the front end will be using. We will be using the [Angular](https://angular.io/) framework. We are currently on version 7 but will be upgrading to version 8 shortly.
 
 ## Get Started
 1. After installing all the tools, open a PowerShell or Command Line window in your desired source code location and run `git clone https://github.com/sogetiprofileteam/profile.git`
