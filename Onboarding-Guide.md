@@ -38,13 +38,10 @@ Here you will find the architecture, libraries, methodologies, and best practice
 
 ## Tools to Install
 * [Visual Studio Code](https://code.visualstudio.com/)
-* [.NET Core 2.2](https://dotnet.microsoft.com/download)
+* [.NET Core 2.2](https://dotnet.microsoft.com/download) - The framework we are using.
 * [Docker](https://www.docker.com/get-started)
 * [Postman](https://www.getpostman.com/)
 * [Git](https://git-scm.com/downloads)
-
-## Framework
-* .NET Core 2.2
 
 # Database
 * ElasticSearch
@@ -57,7 +54,7 @@ Here you will find the architecture, libraries, methodologies, and best practice
 * AWS
 
 ## Other Tools
-* Docker
+* Docker - [Editing Docker Approach for Elasticsearch](https://github.com/sogetiprofileteam/profile-api/wiki/Docker-Approach-for-Elasticsearch)
 
 ## Testing Framework
 * [Here](https://docs.microsoft.com/en-us/dotnet/core/testing/) you can find an introductory to unit testing .NET Applications.
