@@ -39,13 +39,21 @@ Here you will find the architecture, libraries, methodologies, and best practice
 Here you will find the architecture, libraries, methodologies, and best practices the back end will be using. 
 
 ## Get Started
-1. Install the tools shown below
+1. After installing all the tools (VS Code, .NET Core 2.2, Git), open a PowerShell or Command Line window in your desired source code location and run `git clone https://github.com/sogetiprofileteam/profile-api.git`
+2. In the same window run the command `cd .\profile-api`
+3. Then type `cd sogeti-profile-app`
+4. In the same window run the command `code .`
+5. If you do not have NPM/Node JS installed, go to the Front-End Reference page to see how to install it (you can check by opening command prompt and running `npm version`)
+6. Once VSCode opens, run the command `dotnet restore` in the terminal window in VSCode
+7. Run the command `dotnet build`
+8. Finally, run the command 'dotnet watch run'and navigate to `http://localhost:5000/swagger/index.html`
+9. Swagger UI should display with all the functions of the API
 
 ## Tools to Install
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [.NET Core 2.2](https://dotnet.microsoft.com/download) - The framework we are using.
 * [Docker](https://www.docker.com/get-started) - Not used currently
-* [Postman](https://www.getpostman.com/) - Can use Swagger instead
+* [Postman](https://www.getpostman.com/) - Can use Swagger UI instead
 * [Git](https://git-scm.com/downloads)
 
 # Database
@@ -74,7 +82,6 @@ Here you will find the architecture, libraries, methodologies, and best practice
 
 ## How To Articles
 * How to [Dockerize .NET Core Application](https://docs.docker.com/engine/examples/dotnetcore/)
-* How to [Build web API's with MongoDB](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mongo-app?view=aspnetcore-2.2&tabs=visual-studio-code)
 * How to [Deploy Web App Container to Azure with CI Pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/apps/cd/deploy-docker-webapp?view=azure-devops)
 * How to [Create a .NET API with RESTful Web Services](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-2.2&tabs=visual-studio-code)
 * How to [Enable Cross-Origin Requests(CORS) for .NET Core](https://docs.microsoft.com/en-us/aspnet/core/security/cors?view=aspnetcore-2.2)
