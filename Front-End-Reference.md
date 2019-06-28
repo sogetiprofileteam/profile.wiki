@@ -1,5 +1,5 @@
 
-Here you will find the architecture, libraries, methodologies, and best practices the front end will be using. We will be using the [Angular](https://angular.io/) framework. We are currently on version 7 but will be upgrading to version 8 shortly.
+Here you will find the architecture, libraries, methodologies, and best practices the front end will be using. We will be using the [Angular](https://angular.io/) framework. We are currently on version 8.
 
 ## Get Started
 1. After installing all the tools, open a PowerShell or Command Line window in your desired source code location and run `git clone https://github.com/sogetiprofileteam/profile.git`
@@ -27,3 +27,14 @@ Here you will find the architecture, libraries, methodologies, and best practice
 * [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 * [State Management](https://dev.to/avatsaev/simple-state-management-in-angular-with-only-services-and-rxjs-41p8)
 * [Lazing Loading](https://angular.io/guide/lazy-loading-ngmodules)
+## Installing NPM/ Node JS
+1. Download the Node.Js 10.16.0 LTS zip from [nodejs.org](https://nodejs.org/en)
+2. Unzip in a new folder at `C:\Users\**YourUsername**\nodejs`
+3. Open Control Panel
+4. Search for `Environment Variables`
+5. Click to `Edit environment variables for your account`
+6. If there is not a "Path" variable, click New...
+7. Variable Name is `Path`
+8. Variable Value is `C:\Users\**YourUsername**\nodejs\node-v10.15.1-win-x64;`
+9. Save and close
+10. Verify by opening command prompt and running `npm version`
