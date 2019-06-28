@@ -1,1 +1,9 @@
-Welcome to the profile wiki!
+# Welcome to the wiki for the Sogeti Profile App
+
+## Project Goals
+* Create a search page to filter through consultant profiles
+* Display a consultant profile page
+* Edit a consultant profile page
+* Download a consultant profile as a word document
+* Send a profile to a client with a expiring link
+
