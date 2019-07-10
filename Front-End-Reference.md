@@ -14,7 +14,11 @@ Here you will find the architecture, libraries, methodologies, and best practice
 * [Node](https://nodejs.org/en/)
 * [Angular CLI](https://cli.angular.io/)
 * [Git](https://git-scm.com/)
+* **VS Code Extensions**
 * [TSLint](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)
+* [GitLens] (https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+* [Beautify] (https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
+* [Debugger for Chrome] (https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome)
 ## Dependencies
 * [Bootstrap](https://getbootstrap.com/) (Grid and misc mixins/functions only)
 * [Angular Material](https://material.angular.io/)
