@@ -21,6 +21,7 @@
 * Jordan Cahill
 * Rachel Frock
 * Liberty Failor
+* Joshua King
 
 ### Cloud:
 * Rachel Frock - Lead
