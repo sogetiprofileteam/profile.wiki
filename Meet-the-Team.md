@@ -19,13 +19,11 @@
 ### Back End Developers:
 * Zachary Wiseman - Lead
 * Jordan Cahill
-* Leo Gordillo
 * Rachel Frock
 * Liberty Failor
 
 ### Cloud:
 * Rachel Frock - Lead
-* Alexander Velasquez
 
 
 
