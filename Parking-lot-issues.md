@@ -1,10 +1,19 @@
+* Transition feature and issue boards to Azure DevOps
+* Connect Azure DevOps to Github code or move to Azure DevOps code repo
 * Azure DevOps redesign of ci/cd process
-* Permissions
+   * Site to pull from both master branches
+   * Create dev branch to work off of for API
+* Authentication and Authorization
+   * Connect to Sogeti Active Directory (I think Travis Lingenfelder showed a demo of this at Azure Show and Tell in April)
+   * Add Permissions for different user levels
+* Configure API for Azure ElasticSearch instance
 * Data encryption
-* Configure api for azure es instance
-* Transition repo and boards to azure devops??
-* Refactor of skills feature to be less confusing/bug prone
-* Refactor of snackbar success/fail messages
-* Rewrite of edu/cert feature (if necessary)
-* Experience pictures/gallery
-* Codebase consistency/optimization pass
+* SSL
+* Expand Search feature to use ElasticSearch
+* Images (requires Authentication)
+* Expand Experience to have Projects and images
+* Add a Colleges drop-down in Education for a curated list
+   * Rewrite of edu/cert feature (if necessary)
+* Refactor of Skills feature to be less confusing/bug prone
+* Refactor of Snackbar success/fail messages
+* Code base consistency/optimization pass
