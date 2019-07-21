@@ -18,4 +18,4 @@
 * Refactor of Snackbar success/fail messages
 * Code base consistency/optimization pass
 * Export to display skills by DisplayOrder (easy for new person to do)
-* API Token
+* API JWT Bearer Authorization
