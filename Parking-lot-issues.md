@@ -20,3 +20,4 @@
 * Export to display skills by DisplayOrder (easy for new person to do)
 * API JWT Bearer Authorization
 * Change Experiences to Display how Kevin wants it
+* Use ES as search only and use other source for storage integrating using the ELK stack (Elasticsearch, Logstash, Kibana)
